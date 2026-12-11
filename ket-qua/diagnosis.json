@@ -1,0 +1,83 @@
+{
+  "group": "N99",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "ALL",
+      "fix": {
+        "dx": -0.38,
+        "dy": 0.38
+      },
+      "evidence": "point_capture_gain 1.511->1.004, opt_shift 0.532m->0.050m, cyclist_pts_offset 0.322m->0.011m, E6 18->5 (n=220); soi 4 box V2 deu E7, xac minh 2 box V3 OK; QC 11 box: 0 nang, 2 chinh phan tan",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 6,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "khong vuot nguong L-* (Car 4.39x1.83x1.56m, base -1.75m, base-g +0.079m, gain 1.001, n=114); soi 4 box V2: 4/4 OK; QC 10 box: 0 loi chinh",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 4,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "dyaw": 3.1416
+      },
+      "evidence": "Cyclist (n=38) opp_par_car_8m 0.727->0.273, opp_135_8m 0.412->0.176, lane_opp 18/21 (0.857)->3/21 (0.143); soi 4 Cyclist V2 tren cam01/cam06/cam08 deu nguoc 180 deg, xac minh 3 box V3 OK; QC 9 box: 0 nang, 1 chinh",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 7,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.17,
+        "scale_w": 1.17,
+        "scale_h": 1.17,
+        "keep_base": true
+      },
+      "evidence": "Car (n=135) med_lwh (3.54,1.49,1.27)->(4.14,1.74,1.49), inside_4_3 0.0%->60.7%, Car E3 48->1 (toan lo 49->2), base-g giu nguyen +0.091m; soi 3 Car V2 deu E3 + 1 Cyclist OK, xac minh 3 Car V3 OK; QC 10 box: 0 loi chinh",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 7,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "khong vuot nguong L-* (Car 4.12x1.74x1.50m, in4.3=69%, base -1.62m, n=182); soi 4 box V2: 2 OK, 1 E2 via he (Pedestrian), 1 E6 xa (loi le); QC 9 box: 0 nang, 2 chinh (E6 xa)",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 4,
+      "final_file": ""
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "ALL",
+      "fix": {
+        "dz": -0.44
+      },
+      "evidence": "Car med_base -1.23->-1.67m (base-g +0.518->+0.078m), Cyclist -0.89->-1.33m (base-g +0.555->+0.115m), E2 135->71 (n=192); soi 4 box V2 deu E2, xac minh 3 box V3 OK; QC 11 box: 0 nang, 1 chinh",
+      "verdict": "Release",
+      "root_cause": "cảm biến",
+      "opened": 7,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}

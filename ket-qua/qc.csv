@@ -1,0 +1,61 @@
+lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
+lo1,s01f29,p24,Car,7f33f9d552e99ff9be24616354c26fb1bbc8367e67ddcf8a3d1464e8e4ba06d0,P1,OK,,"dat (1000 pts, 4.54x1.66x1.45m, base-g=+0.20m)"
+lo1,s01f29,p37,Cyclist,7f33f9d552e99ff9be24616354c26fb1bbc8367e67ddcf8a3d1464e8e4ba06d0,P1,E2,nhe,day box lech mat dat +0.49m (co the do via he/doc)
+lo1,s03f21,p1,Car,7f33f9d552e99ff9be24616354c26fb1bbc8367e67ddcf8a3d1464e8e4ba06d0,P1,OK,,"on dinh (586 pts, base-g=+0.41m do dia hinh, kich thuoc hop ly)"
+lo1,s03f21,p11,Car,7f33f9d552e99ff9be24616354c26fb1bbc8367e67ddcf8a3d1464e8e4ba06d0,P1,OK,,"on dinh (561 pts, base-g=+0.40m do dia hinh, kich thuoc hop ly)"
+lo1,s03f21,p12,Car,7f33f9d552e99ff9be24616354c26fb1bbc8367e67ddcf8a3d1464e8e4ba06d0,P1,OK,,"dat (26 pts, 3.95x1.69x1.43m, base-g=-0.16m)"
+lo1,s03f49,p3,Cyclist,7f33f9d552e99ff9be24616354c26fb1bbc8367e67ddcf8a3d1464e8e4ba06d0,P1,E1,chinh,Cyclist nguoc huong >155 deg so voi Car sat ben (<6m)
+lo1,s03f49,p23,Car,7f33f9d552e99ff9be24616354c26fb1bbc8367e67ddcf8a3d1464e8e4ba06d0,P1,OK,,"dat (154 pts, 4.13x1.67x1.54m, base-g=-0.31m)"
+lo1,s03f49,p25,Cyclist,7f33f9d552e99ff9be24616354c26fb1bbc8367e67ddcf8a3d1464e8e4ba06d0,P1,E2,chinh,day box lech mat dat +0.66m (co the do via he/doc)
+lo1,s03f49,p40,Car,7f33f9d552e99ff9be24616354c26fb1bbc8367e67ddcf8a3d1464e8e4ba06d0,P1,OK,,"dat (405 pts, 4.01x1.84x1.57m, base-g=-0.08m)"
+lo1,s03f49,p44,Car,7f33f9d552e99ff9be24616354c26fb1bbc8367e67ddcf8a3d1464e8e4ba06d0,P1,OK,,"dat (77 pts, 3.64x1.60x1.49m, base-g=+0.19m)"
+lo1,s05f39,p31,Cyclist,7f33f9d552e99ff9be24616354c26fb1bbc8367e67ddcf8a3d1464e8e4ba06d0,P1,E2,nhe,day box lech mat dat +0.65m (co the do via he/doc)
+lo2,s01f05,p4,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,E3,nhe,kich thuoc 4.60x2.49x2.58m ngoai nguong 15% Bang 4.3
+lo2,s01f44,p1,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"dat (14 pts, 0.54x0.59x1.68m, base-g=-0.05m)"
+lo2,s01f44,p5,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"dat (24 pts, 4.39x1.59x1.44m, base-g=-0.17m)"
+lo2,s02f22,p18,Pedestrian,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"dat (19 pts, 0.85x0.78x1.67m, base-g=+0.13m)"
+lo2,s04f12,p2,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"dat (47 pts, 4.47x1.88x1.57m, base-g=+0.00m)"
+lo2,s04f12,p8,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"dat (105 pts, 4.51x1.96x1.49m, base-g=+0.08m)"
+lo2,s04f12,p16,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"dat (34 pts, 2.39x0.99x1.44m, base-g=+0.20m)"
+lo2,s05f28,p8,Car,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"dat (2320 pts, 4.44x1.89x1.44m, base-g=+0.10m)"
+lo2,s05f28,p19,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"dat (77 pts, 1.76x0.80x1.67m, base-g=+0.06m)"
+lo2,s05f28,p24,Cyclist,95957e45fbb0c787a4900bff5ec1a036ae34fc434ee620de5edd202c0b9e6be6,P2,OK,,"dat (49 pts, 1.85x0.85x1.80m, base-g=+0.08m)"
+lo3,s01f33,p25,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,E2,nhe,day box lech mat dat -0.52m (co the do via he/doc)
+lo3,s01f33,p32,Pedestrian,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,OK,,"dat (17 pts, 0.88x0.78x1.94m, base-g=-0.22m)"
+lo3,s03f14,p7,Cyclist,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,OK,,"on dinh (35 pts, base-g=+0.42m do dia hinh, kich thuoc hop ly)"
+lo3,s03f14,p19,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,E2,nhe,day box lech mat dat +0.49m (co the do via he/doc)
+lo3,s03f45,p28,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,OK,,"dat (231 pts, 4.01x1.68x1.48m, base-g=-0.14m)"
+lo3,s05f12,p31,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,OK,,"dat (597 pts, 3.73x1.68x1.56m, base-g=+0.09m)"
+lo3,s05f24,p8,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,OK,,"dat (17 pts, 3.74x1.64x1.54m, base-g=+0.17m)"
+lo3,s05f24,p13,Pedestrian,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,E2,chinh,day box lech mat dat -0.72m (co the do via he/doc)
+lo3,s05f24,p21,Car,7f44a7aa234d8f1a7c6dd9ee599e50c81ce70a068da530a692f1af867742dc81,P3,OK,,"dat (227 pts, 3.69x1.68x1.50m, base-g=+0.20m)"
+lo4,s02f27,p1,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,E2,nhe,day box lech mat dat +0.50m (co the do via he/doc)
+lo4,s02f27,p25,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"on dinh (49 pts, base-g=+0.43m do dia hinh, kich thuoc hop ly)"
+lo4,s02f27,p27,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"dat (48 pts, 3.64x1.74x1.53m, base-g=+0.07m)"
+lo4,s03f52,p10,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"dat (57 pts, 3.79x1.74x1.52m, base-g=+0.11m)"
+lo4,s03f52,p12,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"dat (110 pts, 4.52x1.90x1.55m, base-g=+0.15m)"
+lo4,s03f52,p13,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"dat (1314 pts, 4.50x1.78x1.36m, base-g=-0.24m)"
+lo4,s03f52,p19,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"dat (236 pts, 3.98x1.66x1.47m, base-g=-0.16m)"
+lo4,s04f07,p24,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"dat (160 pts, 4.41x1.84x1.46m, base-g=+0.31m)"
+lo4,s04f07,p26,Cyclist,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"on dinh (178 pts, base-g=-0.36m do dia hinh, kich thuoc hop ly)"
+lo4,s05f09,p13,Car,7376ef2e15576f4aee69d553592818a448d3c2bb88235f9c0604eb13c8067ccd,P4,OK,,"dat (1211 pts, 4.71x1.79x1.43m, base-g=+0.08m)"
+lo5,s01f18,p13,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,OK,,"dat (323 pts, 1.90x0.69x1.76m, base-g=-0.10m)"
+lo5,s01f40,p12,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,OK,,"dat (43 pts, 1.91x0.78x1.75m, base-g=-0.22m)"
+lo5,s01f40,p35,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,OK,,"dat (206 pts, 3.73x1.92x1.44m, base-g=+0.07m)"
+lo5,s02f33,p21,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,OK,,"dat (87 pts, 4.58x1.94x1.81m, base-g=+0.26m)"
+lo5,s02f33,p23,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,OK,,"dat (13 pts, 4.14x1.72x1.67m, base-g=+0.00m)"
+lo5,s04f13,p21,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,E6,chinh,box it diem (3 pts o 23.1m)
+lo5,s04f13,p28,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,E6,chinh,box it diem (2 pts o 28.6m)
+lo5,s04f58,p20,Cyclist,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,OK,,"dat (34 pts, 1.79x0.51x1.65m, base-g=-0.21m)"
+lo5,s04f58,p22,Car,2f078c946466f279fbb2a495ed8d2ae1e55df723ea544c1c4b3b7c1e44123b96,P5,OK,,"dat (1716 pts, 4.55x1.66x1.37m, base-g=+0.15m)"
+lo6,s01f43,p14,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,"dat (67 pts, 3.91x1.67x1.35m, base-g=-0.23m)"
+lo6,s01f43,p18,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,E2,nhe,day box lech mat dat -0.58m (co the do via he/doc)
+lo6,s01f56,p20,Pedestrian,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,"dat (40 pts, 0.95x0.77x1.66m, base-g=+0.24m)"
+lo6,s02f34,p6,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,"dat (50 pts, 4.08x1.71x1.54m, base-g=+0.00m)"
+lo6,s02f34,p11,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,"dat (349 pts, 4.46x1.87x1.46m, base-g=+0.05m)"
+lo6,s02f34,p16,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,"dat (67 pts, 3.86x1.71x1.56m, base-g=+0.09m)"
+lo6,s03f57,p2,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,"dat (88 pts, 4.52x1.89x1.62m, base-g=-0.09m)"
+lo6,s03f57,p30,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,"dat (514 pts, 4.18x1.71x1.56m, base-g=+0.19m)"
+lo6,s03f57,p38,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,"dat (39 pts, 4.19x1.72x1.50m, base-g=+0.23m)"
+lo6,s03f57,p39,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,E2,chinh,day box lech mat dat +1.30m (co the do via he/doc)
+lo6,s05f41,p8,Car,f48f2e0c3e932158ef2bd29fc6d2174e7db5f593603bc7ba860687c33075b322,P4,OK,,"dat (53 pts, 3.37x1.83x1.52m, base-g=+0.21m)"
